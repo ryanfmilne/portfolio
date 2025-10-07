@@ -175,7 +175,7 @@ export default function Portfolio() {
               <h3 className="font-bold text-gray-900">14+ Years in Web Development</h3>
               <p className="text-gray-700">
                 From founding an e-commerce business to building custom platforms for clients, 
-                I've handled every aspect of web development from design to deployment.
+                I&apos;ve handled every aspect of web development from design to deployment.
               </p>
             </div>
             <div>
@@ -199,7 +199,7 @@ export default function Portfolio() {
       {/* CTA Section */}
       <section className="max-w-6xl mx-auto px-6 py-12 mb-12">
         <div className="bg-gradient-to-r from-blue-600 to-blue-700 rounded-lg shadow-lg p-12 text-center text-white">
-          <h2 className="text-3xl font-bold mb-4">Let's Work Together</h2>
+          <h2 className="text-3xl font-bold mb-4">Let&apos;s Work Together</h2>
           <p className="text-xl mb-6 text-blue-100">
             Available for full-time web development positions
           </p>
